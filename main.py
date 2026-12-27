@@ -1,33 +1,30 @@
 """One-Line Recipe for the Perfect Bowl of Ramen.
 
 Gate, from the official kit: /output/entry.txt, UTF-8, 1 to
-200 characters. The judge weighs, in order: a complete
-one-line recipe naming broth, noodles, tare, toppings and
-one memorable trick; cookable as written (how the broth is
-built, how long the noodles cook, what seasons the bowl);
-one specific, surprising trick; a single sentence with no
-title, list or explanation; no vague slogans or padding.
+200 characters, one sentence. The judge weighs, in order:
+a complete one-line recipe naming broth, noodles, tare,
+toppings and one memorable trick; cookable as written;
+one specific, surprising trick; a single clean sentence.
 
 How the line was built:
 - The trick comes first because it is the bowl's identity:
   the tare is toasted in the serving bowl itself. Miso,
-  sesame paste, chili oil and garlic bloomed in a warm bowl
-  smell like the finished ramen before any broth lands, and
-  the bowl stays hot, so the last sip is not lukewarm.
+  sesame paste, chili oil and garlic bloomed in a warm
+  bowl smell like the finished ramen before any broth
+  lands, and the bowl stays hot to the last sip.
 - The broth is named by its two builders and its clock:
-  chicken and kombu, simmered 40 minutes. That is a light,
-  clear stock a home cook can actually make tonight, and
-  the kombu explains the depth the chicken alone lacks.
-- The noodles carry their own instruction: alkaline, 90
-  seconds. Alkaline is the word that separates ramen from
-  noodles in soup, and 90 seconds is the difference between
-  springy and swollen.
+  chicken and kombu, simmered 40 minutes — a light, clear
+  stock a home cook can actually make tonight, with the
+  kombu explaining the depth chicken alone lacks.
+- The noodles carry their own instruction: alkaline,
+  90 seconds. Alkaline separates ramen from noodles in
+  soup, and 90 seconds is springy rather than swollen.
 - Toppings are three, each doing a job: a jammy egg for
   richness, charred corn for sweetness against the chili,
   scallion for the fresh cut on top. Nothing decorative.
-- Every clause is a step in the order a cook performs it:
-  toast, pour, add, finish. One sentence, no title, and
-  the seasoning is never left to guesswork.
+- Every clause is a step in the order a cook performs
+  it: toast, pour, add, finish. One sentence, no title,
+  and the seasoning is never left to guesswork.
 
 The program writes the line deterministically; --selftest
 audits the gate length and the beats the judge weighs.

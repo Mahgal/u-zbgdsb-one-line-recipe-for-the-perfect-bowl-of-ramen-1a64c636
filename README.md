@@ -6,30 +6,12 @@
 
 Entry for the make.fun bounty of the same name. Free entry,
 verified from the official kit: `competition.yaml` carries no
-`entry_fee` field and `RULES.txt` has no entry-fee section.
-The gate is one UTF-8 text of 1–200 characters at
-`/output/entry.txt`.
-
-## The line
-
-> Toast miso, sesame paste, chili oil and garlic in a warm
-> bowl, pour over chicken-kombu broth simmered 40 minutes,
-> add alkaline noodles cooked 90 seconds, then a jammy egg,
-> charred corn and scallion.
-
-The trick is the tare toasted in the serving bowl itself —
-miso, sesame, chili oil and garlic bloomed where the ramen
-will be eaten, so the bowl is hot and fragrant before the
-broth lands. Broth, noodles and toppings each carry a
-concrete instruction: chicken-kombu for 40 minutes, alkaline
-noodles for 90 seconds, and three toppings that each do a
-job (richness, sweetness, freshness).
+`entry_fee` field. The gate is one UTF-8 text of 1-200 characters at `/output/entry.txt`.
 
 ## Run
 
-`python3 main.py` writes `entry.txt` (to `$MAKEFUN_OUTPUT_DIR`
-or `/output`). `python3 main.py --selftest` audits the gate
-length and every beat. Python 3 standard library only,
-deterministic output.
+`python3 main.py` writes `entry.txt` (to `$MAKEFUN_OUTPUT_DIR` or `/output`); `python3 main.py --selftest` audits the gate and every beat.
+
+Deterministic output, standard library only unless noted.
 
 MIT licensed; see `LICENSE`.
